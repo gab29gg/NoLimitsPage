@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NO LIMITS — Suplementación Deportiva de Alto Rendimiento</title>
+  <meta name="description" content="Landing page de NO LIMITS. Suplementos deportivos con formulación de alta pureza, estética sobria y rendimiento supremo.">
+  <link rel="stylesheet" href="css/styles.css">
+  
+  <!-- Ícono Oficial de Pestaña (Favicon) -->
+  <link rel="icon" type="image/png" href="assets/images/logo-emblem.png">
+  <link rel="apple-touch-icon" href="assets/images/logo-emblem.png">
+
+  <!-- Metadatos Open Graph y Redes Sociales para previsualización en WhatsApp -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NO LIMITS — Suplementación Deportiva de Alto Rendimiento">
+  <meta property="og:description" content="Nutrición deportiva desarrollada para atletas que demandan máxima concentración activa, pureza certificada y estándares de nivel competitivo.">
+  <meta property="og:image" content="assets/images/hero-presentation.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NO LIMITS — Suplementación Deportiva de Alto Rendimiento">
+  <meta name="twitter:description" content="Nutrición deportiva desarrollada para atletas que demandan máxima concentración activa, pureza certificada y estándares de nivel competitivo.">
+  <meta name="twitter:image" content="assets/images/hero-presentation.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+  <!-- ========================================================================
+       1. Encabezado con Logo Oficial y Navegación
+       ======================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <!-- Logo Oficial: Isotipo Nítido de Marca + Tipografía Oficial -->
+      <a href="#hero" class="brand-link" aria-label="NO LIMITS Inicio">
+        <img src="assets/images/logo-emblem.png" alt="Isotipo Oficial NO LIMITS" class="brand-logo-img">
+        <div class="brand-text-wrap">
+          <span class="brand-title">NO LIMITS</span>
+          <span class="brand-subtitle">Sports Nutrition</span>
+        </div>
+      </a>
+
+      <!-- Navegación Principal -->
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="#hero" class="nav-link">Inicio</a>
+        <a href="catalogo.html" class="nav-link">Catálogo</a>
+        <a href="#marca" class="nav-link">Filosofía</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+        <div class="mobile-nav-cta">
+          <a href="#contacto" class="btn btn-gold btn-sm" style="width: 100%;">Consulta Directa</a>
+        </div>
+      </nav>
+
+      <!-- Botón de acción directa y menú móvil -->
+      <div class="nav-actions">
+        <a href="#contacto" class="btn btn-gold btn-sm nav-cta-btn">Consulta Directa</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Overlay para cierre táctil del menú en celulares -->
+  <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
+
+  <main>
+    <!-- ========================================================================
+         2. Portada (Hero) con Imagen Oficial de Presentación
+         ======================================================================== -->
+    <section class="hero-section" id="hero">
+      <div class="container">
+        <div class="hero-grid">
+          
+          <!-- Contenido textual del Hero (Jerarquía limpia y sin redundancia) -->
+          <div class="hero-content">
+            <div class="section-tag">
+              <span>Formulación Atlética de Precisión</span>
+            </div>
+            
+            <h1 class="hero-headline">
+              SUPERÁ TU LÍMITE.<br>
+              <span class="text-gradient-gold">POTENCIA Y EVOLUCIÓN.</span>
+            </h1>
+            
+            <p class="hero-description">
+              Nutrición deportiva desarrollada para atletas que demandan máxima concentración activa, pureza certificada y estándares de nivel competitivo.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="catalogo.html" class="btn btn-gold">
+                Ver Catálogo
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+              <a href="#contacto" class="btn btn-silver">
+                Contacto Directo
+              </a>
+            </div>
+
+            <!-- Métricas de muestra en oro y plata -->
+            <div class="hero-metrics">
+              <div class="metric-item">
+                <div class="metric-value">100%</div>
+                <div class="metric-label">Pureza Testeada</div>
+              </div>
+              <div class="metric-item">
+                <div class="metric-value">0%</div>
+                <div class="metric-label">Rellenos Ocultos</div>
+              </div>
+              <div class="metric-item">
+                <div class="metric-value text-gold">PRO</div>
+                <div class="metric-label">Grado Deportivo</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Presentación Visual Oficial (Primera Imagen del Usuario) -->
+          <div class="hero-presentation-wrap">
+            <div class="hero-presentation-frame">
+              <img 
+                src="assets/images/hero-presentation.jpg" 
+                alt="NO LIMITS — No Desaparecimos. Evolucionamos. Coming Soon" 
+                class="hero-presentation-img"
+                loading="eager"
+              >
+              <div class="hero-badge-floating">
+                <span class="floating-dot"></span>
+                <div>
+                  <span class="floating-text-title">Evolución Oficial</span>
+                  <span class="floating-text-sub">— Próximo Lanzamiento</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         3. Acceso al Catálogo Oficial (Sección Dedicada)
+         ======================================================================== -->
+    <section class="catalog-teaser-section" id="catalogoTeaser">
+      <div class="container">
+        <div class="catalog-teaser-card">
+          <div class="teaser-content">
+            <div class="section-tag">
+              <span>Línea Oficial &bull; Alto Rendimiento</span>
+            </div>
+            <h2 class="teaser-title">
+              EXPLORÁ NUESTRO <span class="text-gradient-gold">CATÁLOGO DE PRODUCTOS</span>
+            </h2>
+            <p class="teaser-desc">
+              Accedé a la gama completa de suplementación deportiva: proteínas, creatinas, termogénicos, colágeno y salud articular con especificaciones técnicas y precios de referencia.
+            </p>
+          </div>
+          <div class="teaser-action">
+            <a href="catalogo.html" class="btn btn-gold">
+              Ver Catálogo Completo
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         4. Breve sección sobre la marca (Filosofía)
+         ======================================================================== -->
+    <section class="about-section" id="marca">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">
+            <span>Nuestra Filosofía</span>
+          </div>
+          <h2 class="section-title">
+            INGENIERÍA PARA <span class="text-gradient-gold">TU CUERPO</span>
+          </h2>
+          <p class="section-desc">
+            En NO LIMITS creemos que el rendimiento físico requiere honestidad técnica y máxima calidad. Nuestra meta es entregar nutrición deportiva de grado profesional con total transparencia.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          
+          <div class="pillar-card">
+            <h3 class="pillar-title">Formulación Transparente</h3>
+            <p class="pillar-desc">
+              Sin mezclas propietarias engañosas. Declaramos exactamente cada miligramo activo presente en nuestras dosis, respaldado por literatura científica contemporánea.
+            </p>
+          </div>
+
+          <div class="pillar-card">
+            <h3 class="pillar-title">Pureza Sin Rellenos</h3>
+            <p class="pillar-desc">
+              Eliminamos azúcares superfluos, colorantes artificiales agresivos y espesantes que ralentizan la asimilación digestiva del atleta.
+            </p>
+          </div>
+
+          <div class="pillar-card">
+            <h3 class="pillar-title">Estética &amp; Rigor</h3>
+            <p class="pillar-desc">
+              Una línea que se siente y luce profesional. Diseñada para atletas que entienden que el entrenamiento es una disciplina diaria de precisión absoluta.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         5. Contacto Directo y Asesoramiento
+         ======================================================================== -->
+    <section class="contact-section" id="contacto">
+      <div class="container">
+        <div class="contact-layout">
+          
+          <!-- Columna Izquierda: Información de Contacto -->
+          <div class="contact-info">
+            <div class="section-tag">
+              <span>Canales Directos</span>
+            </div>
+            <h2 class="contact-info-title">
+              ¿LISTO PARA ELEVAR<br>
+              <span class="text-gradient-gold">TU RENDIMIENTO?</span>
+            </h2>
+            <p class="contact-info-desc">
+              Ponete en contacto con nuestro equipo para consultas sobre disponibilidad de muestras, distribución o asesoramiento técnico sobre nuestras formulaciones.
+            </p>
+
+            <div class="direct-channels">
+              <a href="mailto:contacto@nolimits-demo.com" class="channel-card">
+                <div class="channel-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div>
+                  <div class="channel-title">Correo Electrónico Oficial</div>
+                  <div class="channel-value">contacto@nolimits-demo.com</div>
+                  <div class="channel-note">Respuesta técnica en menos de 24 hs</div>
+                </div>
+              </a>
+
+              <a href="https://wa.me/5492657281365?text=Hola%20NO%20LIMITS,%20quisiera%20más%20información%20sobre%20los%20suplementos" target="_blank" rel="noopener noreferrer" class="channel-card">
+                <div class="channel-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div>
+                  <div class="channel-title">WhatsApp Oficial Directo</div>
+                  <div class="channel-value">+54 9 2657 28-1365</div>
+                  <div class="channel-note">Atención de lunes a viernes (9 a 18 hs)</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Columna Derecha: Formulario de Consulta Rápida -->
+          <div class="contact-form-card">
+            <form id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="userName" class="form-label">Nombre completo</label>
+                <input type="text" id="userName" class="form-input" placeholder="Ej: Alex Mercer" autocomplete="name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="userEmail" class="form-label">Correo electrónico</label>
+                <input type="email" id="userEmail" class="form-input" placeholder="tu@email.com" autocomplete="email" required>
+              </div>
+
+              <div class="form-group">
+                <label for="userInterest" class="form-label">Producto de interés</label>
+                <input type="text" id="userInterest" class="form-input" placeholder="Ej: ISO Whey Pure, Creatina, Asesoramiento...">
+              </div>
+
+              <div class="form-group">
+                <label for="userMessage" class="form-label">Mensaje o consulta</label>
+                <textarea id="userMessage" class="form-textarea" placeholder="Escribí tu consulta técnica aquí..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-gold btn-contact-submit" style="width: 100%;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span>Iniciar Consulta por WhatsApp</span>
+              </button>
+
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite">
+                <div class="feedback-icon">✓</div>
+                <div>
+                  <strong>Abriendo WhatsApp Oficial...</strong>
+                  <p>Te estamos redirigiendo a la línea comercial oficial de NO LIMITS con tu consulta precargada.</p>
+                </div>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Botón Flotante de Contacto Rápido (WhatsApp FAB) -->
+  <a href="https://wa.me/5492657281365?text=Hola%20NO%20LIMITS,%20quisiera%20más%20información%20sobre%20los%20suplementos" 
+     class="floating-whatsapp-btn" 
+     target="_blank" 
+     rel="noopener noreferrer" 
+     aria-label="Hablar con un asesor por WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+    </svg>
+    <span class="floating-tooltip">Hablar con Asesor</span>
+  </a>
+
+  <!-- ========================================================================
+       Pie de página Oficial con Isotipo y Navegación Estructurada
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        
+        <!-- Columna 1: Marca & Misión -->
+        <div class="footer-brand">
+          <a href="#hero" class="brand-link" aria-label="NO LIMITS Inicio">
+            <img src="assets/images/logo-emblem.png" alt="Isotipo Oficial NO LIMITS" class="brand-logo-img">
+            <div class="brand-text-wrap">
+              <span class="brand-title">NO LIMITS</span>
+              <span class="brand-subtitle">Sports Nutrition</span>
+            </div>
+          </a>
+          <p>
+            Suplementación deportiva de grado competitivo. Formulaciones con concentración activa máxima, pureza testeada y total transparencia técnica.
+          </p>
+        </div>
+
+        <!-- Columna 2: Fórmulas Destacadas -->
+        <div class="footer-nav-col">
+          <h4>Fórmulas</h4>
+          <ul>
+            <li><a href="catalogo.html">ISO Whey Pure</a></li>
+            <li><a href="catalogo.html">Creapure® Ultra</a></li>
+            <li><a href="catalogo.html">Mervick Whey Bar</a></li>
+            <li><a href="catalogo.html">Ver Todo el Catálogo</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 3: Navegación & Compañía -->
+        <div class="footer-nav-col">
+          <h4>Compañía</h4>
+          <ul>
+            <li><a href="#hero">Inicio</a></li>
+            <li><a href="catalogo.html">Catálogo Completo</a></li>
+            <li><a href="#marca">Filosofía de Marca</a></li>
+            <li><a href="#contacto">Contacto Directo</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 4: Transparencia & Legal -->
+        <div class="footer-nav-col">
+          <h4>Transparencia</h4>
+          <ul>
+            <li><a href="#contacto">Pureza &amp; Laboratorio</a></li>
+            <li><a href="#contacto">Términos de Servicio (Demo)</a></li>
+            <li><a href="#contacto">Aviso de Privacidad</a></li>
+            <li><a href="#contacto">Preguntas Frecuentes</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Barra Inferior de Derechos y Disclaimer -->
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          &copy; <span id="currentYear">2026</span> <strong>NO LIMITS</strong> Sports Nutrition. Todos los derechos reservados.
+        </div>
+        <div class="disclaimer-badge">
+          ⚡ Versión Demostrativa 1.0 — Datos y precios de referencia para catálogo.
+        </div>
+        <a href="#hero" class="scroll-top-link" aria-label="Volver al inicio de la página">
+          <span>Volver arriba</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

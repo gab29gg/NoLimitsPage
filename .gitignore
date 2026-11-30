@@ -1,0 +1,24 @@
+# ==============================================================================
+# NO LIMITS — Git Ignore Configuration
+# ==============================================================================
+
+# Archivos temporales del sistema operativo
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Configuraciones locales de editores e IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos de registro y temporales
+*.log
+*.tmp
+*.bak
+
+# Documentación interna de desarrollo (descomentar si el repositorio es público)
+# CONTEXTO_PROYECTO.md

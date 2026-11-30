@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="metalSilver2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="35%" stop-color="#D1D5DB"/>
+      <stop offset="50%" stop-color="#9CA3AF"/>
+      <stop offset="70%" stop-color="#E5E7EB"/>
+      <stop offset="100%" stop-color="#6B7280"/>
+    </linearGradient>
+
+    <linearGradient id="lidMetal2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2D3748"/>
+      <stop offset="30%" stop-color="#E2E8F0"/>
+      <stop offset="50%" stop-color="#A0AEC0"/>
+      <stop offset="70%" stop-color="#EDF2F7"/>
+      <stop offset="100%" stop-color="#1A202C"/>
+    </linearGradient>
+
+    <linearGradient id="matteTub2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0E1015"/>
+      <stop offset="25%" stop-color="#1B1E26"/>
+      <stop offset="55%" stop-color="#14161E"/>
+      <stop offset="85%" stop-color="#212631"/>
+      <stop offset="100%" stop-color="#0B0C10"/>
+    </linearGradient>
+
+    <radialGradient id="shadow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(0,0,0,0.65)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0)"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="200" cy="415" rx="115" ry="20" fill="url(#shadow2)"/>
+
+  <!-- Cap / Lid -->
+  <rect x="130" y="110" width="140" height="34" rx="5" fill="url(#lidMetal2)"/>
+  <line x1="140" y1="116" x2="140" y2="138" stroke="#4A5568" stroke-width="1.5" opacity="0.7"/>
+  <line x1="160" y1="116" x2="160" y2="138" stroke="#4A5568" stroke-width="1.5" opacity="0.7"/>
+  <line x1="240" y1="116" x2="240" y2="138" stroke="#4A5568" stroke-width="1.5" opacity="0.7"/>
+  <line x1="260" y1="116" x2="260" y2="138" stroke="#4A5568" stroke-width="1.5" opacity="0.7"/>
+
+  <!-- Tub Body (Compact Cylinder) -->
+  <path d="M120 144 L280 144 Q290 144 290 156 L290 380 Q290 395 275 395 L125 395 Q110 395 110 380 L110 156 Q110 144 120 144 Z" fill="url(#matteTub2)"/>
+
+  <!-- Label Surface -->
+  <rect x="122" y="175" width="156" height="185" rx="6" fill="#12141A" stroke="url(#metalSilver2)" stroke-width="1.2" opacity="0.95"/>
+
+  <!-- Label Typography -->
+  <text x="200" y="208" text-anchor="middle" font-family="'Outfit', sans-serif" font-weight="900" font-size="14" fill="url(#metalSilver2)" letter-spacing="4">NO LIMITS</text>
+  <line x1="145" y1="220" x2="255" y2="220" stroke="url(#metalSilver2)" stroke-width="0.8" opacity="0.4"/>
+
+  <text x="200" y="252" text-anchor="middle" font-family="'Outfit', sans-serif" font-weight="800" font-size="21" fill="#FFFFFF" letter-spacing="1">CREAPURE®</text>
+  <text x="200" y="270" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="500" font-size="10" fill="#9CA3AF" letter-spacing="2.5">MICRONIZED CREATINE</text>
+
+  <!-- Nutrition Badge -->
+  <rect x="145" y="288" width="110" height="38" rx="4" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="175" y="305" text-anchor="middle" font-family="'Outfit', sans-serif" font-weight="700" font-size="13" fill="#FFFFFF">5g</text>
+  <text x="175" y="318" text-anchor="middle" font-family="'Inter', sans-serif" font-size="8" fill="#9CA3AF">DOSE</text>
+  <line x1="200" y1="294" x2="200" y2="320" stroke="rgba(255,255,255,0.15)"/>
+  <text x="225" y="305" text-anchor="middle" font-family="'Outfit', sans-serif" font-weight="700" font-size="13" fill="#FFFFFF">100%</text>
+  <text x="225" y="318" text-anchor="middle" font-family="'Inter', sans-serif" font-size="8" fill="#9CA3AF">PURITY</text>
+
+  <text x="200" y="346" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" font-size="10" fill="url(#metalSilver2)" letter-spacing="1.5">300G / 60 SERVINGS</text>
+
+  <!-- Specular highlight -->
+  <line x1="118" y1="160" x2="118" y2="375" stroke="rgba(255,255,255,0.18)" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

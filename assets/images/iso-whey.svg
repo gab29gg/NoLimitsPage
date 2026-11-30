@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 450" width="100%" height="100%">
+  <defs>
+    <!-- Metallic Silver Gradients -->
+    <linearGradient id="metalSilver" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="35%" stop-color="#D1D5DB"/>
+      <stop offset="50%" stop-color="#9CA3AF"/>
+      <stop offset="65%" stop-color="#E5E7EB"/>
+      <stop offset="100%" stop-color="#6B7280"/>
+    </linearGradient>
+
+    <linearGradient id="lidMetal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4B5563"/>
+      <stop offset="25%" stop-color="#E5E7EB"/>
+      <stop offset="50%" stop-color="#9CA3AF"/>
+      <stop offset="75%" stop-color="#F3F4F6"/>
+      <stop offset="100%" stop-color="#374151"/>
+    </linearGradient>
+
+    <!-- Matte Dark Body Gradient -->
+    <linearGradient id="matteTub" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#111317"/>
+      <stop offset="20%" stop-color="#1F232B"/>
+      <stop offset="50%" stop-color="#16181E"/>
+      <stop offset="80%" stop-color="#242831"/>
+      <stop offset="100%" stop-color="#0D0E11"/>
+    </linearGradient>
+
+    <!-- Soft Ambient Shadow -->
+    <radialGradient id="tubShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(0,0,0,0.7)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0)"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="200" cy="415" rx="130" ry="22" fill="url(#tubShadow)"/>
+
+  <!-- Tub Cap / Lid -->
+  <path d="M120 65 L280 65 Q285 65 285 72 L285 98 Q285 102 280 102 L120 102 Q115 102 115 98 L115 72 Q115 65 120 65 Z" fill="url(#lidMetal)"/>
+  <!-- Lid Ridges -->
+  <line x1="130" y1="72" x2="130" y2="95" stroke="#374151" stroke-width="2" opacity="0.6"/>
+  <line x1="150" y1="72" x2="150" y2="95" stroke="#374151" stroke-width="2" opacity="0.6"/>
+  <line x1="170" y1="72" x2="170" y2="95" stroke="#374151" stroke-width="2" opacity="0.6"/>
+  <line x1="230" y1="72" x2="230" y2="95" stroke="#374151" stroke-width="2" opacity="0.6"/>
+  <line x1="250" y1="72" x2="250" y2="95" stroke="#374151" stroke-width="2" opacity="0.6"/>
+  <line x1="270" y1="72" x2="270" y2="95" stroke="#374151" stroke-width="2" opacity="0.6"/>
+
+  <!-- Tub Neck -->
+  <path d="M128 102 L272 102 L275 116 L125 116 Z" fill="#14161C"/>
+
+  <!-- Tub Body -->
+  <path d="M110 120 Q100 122 95 138 L85 365 Q82 395 125 398 L275 398 Q318 395 315 365 L305 138 Q300 122 290 120 Z" fill="url(#matteTub)"/>
+
+  <!-- Metallic Foil Label Panel -->
+  <rect x="102" y="160" width="196" height="200" rx="8" fill="#14161D" stroke="url(#metalSilver)" stroke-width="1.2" opacity="0.95"/>
+
+  <!-- Label Details -->
+  <text x="200" y="195" text-anchor="middle" font-family="'Outfit', sans-serif" font-weight="900" font-size="16" fill="url(#metalSilver)" letter-spacing="4">NO LIMITS</text>
+  <line x1="130" y1="208" x2="270" y2="208" stroke="url(#metalSilver)" stroke-width="0.8" opacity="0.5"/>
+
+  <text x="200" y="240" text-anchor="middle" font-family="'Outfit', sans-serif" font-weight="800" font-size="24" fill="#FFFFFF" letter-spacing="1">ISO WHEY</text>
+  <text x="200" y="260" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="500" font-size="11" fill="#9CA3AF" letter-spacing="3">100% HYDROLYZED ISOLATE</text>
+
+  <!-- Nutrition highlight badge -->
+  <rect x="135" y="280" width="130" height="42" rx="4" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="165" y="298" text-anchor="middle" font-family="'Outfit', sans-serif" font-weight="700" font-size="14" fill="#FFFFFF">28g</text>
+  <text x="165" y="312" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9" fill="#9CA3AF">PROTEIN</text>
+  <line x1="200" y1="286" x2="200" y2="316" stroke="rgba(255,255,255,0.15)"/>
+  <text x="235" y="298" text-anchor="middle" font-family="'Outfit', sans-serif" font-weight="700" font-size="14" fill="#FFFFFF">0g</text>
+  <text x="235" y="312" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9" fill="#9CA3AF">SUGAR</text>
+
+  <text x="200" y="345" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" font-size="10" fill="url(#metalSilver)" letter-spacing="1.5">NET WT 2.0 KG (4.4 LBS)</text>
+
+  <!-- Metallic Gloss Highlight -->
+  <path d="M96 150 L92 360 Q91 372 98 382" stroke="rgba(255,255,255,0.15)" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

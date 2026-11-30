@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="metalSilver3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="30%" stop-color="#E2E8F0"/>
+      <stop offset="55%" stop-color="#94A3B8"/>
+      <stop offset="80%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+
+    <linearGradient id="lidMetal3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="25%" stop-color="#F1F5F9"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="75%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+
+    <linearGradient id="matteTub3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A0B0E"/>
+      <stop offset="20%" stop-color="#181B22"/>
+      <stop offset="50%" stop-color="#121419"/>
+      <stop offset="80%" stop-color="#1F242E"/>
+      <stop offset="100%" stop-color="#08090C"/>
+    </linearGradient>
+
+    <radialGradient id="shadow3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(0,0,0,0.65)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0)"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="200" cy="415" rx="120" ry="20" fill="url(#shadow3)"/>
+
+  <!-- Cap / Lid -->
+  <rect x="125" y="90" width="150" height="36" rx="5" fill="url(#lidMetal3)"/>
+  <line x1="135" y1="96" x2="135" y2="120" stroke="#334155" stroke-width="1.5" opacity="0.8"/>
+  <line x1="155" y1="96" x2="155" y2="120" stroke="#334155" stroke-width="1.5" opacity="0.8"/>
+  <line x1="245" y1="96" x2="245" y2="120" stroke="#334155" stroke-width="1.5" opacity="0.8"/>
+  <line x1="265" y1="96" x2="265" y2="120" stroke="#334155" stroke-width="1.5" opacity="0.8"/>
+
+  <!-- Body -->
+  <path d="M115 126 L285 126 Q295 126 295 138 L295 385 Q295 398 280 398 L120 398 Q105 398 105 385 L105 138 Q105 126 115 126 Z" fill="url(#matteTub3)"/>
+
+  <!-- High-Tech Geometric Label -->
+  <rect x="116" y="160" width="168" height="200" rx="6" fill="#111318" stroke="url(#metalSilver3)" stroke-width="1.2" opacity="0.95"/>
+
+  <!-- Typography -->
+  <text x="200" y="195" text-anchor="middle" font-family="'Outfit', sans-serif" font-weight="900" font-size="14" fill="url(#metalSilver3)" letter-spacing="4">NO LIMITS</text>
+  <line x1="140" y1="207" x2="260" y2="207" stroke="url(#metalSilver3)" stroke-width="0.8" opacity="0.4"/>
+
+  <text x="200" y="240" text-anchor="middle" font-family="'Outfit', sans-serif" font-weight="900" font-size="22" fill="#FFFFFF" letter-spacing="2">APEX PRE-WORKOUT</text>
+  <text x="200" y="258" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="500" font-size="10" fill="#94A3B8" letter-spacing="3">EXPLOSIVE FOCUS &amp; PUMP</text>
+
+  <!-- Nutrition Badge -->
+  <rect x="135" y="278" width="130" height="42" rx="4" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="165" y="296" text-anchor="middle" font-family="'Outfit', sans-serif" font-weight="700" font-size="14" fill="#FFFFFF">8000mg</text>
+  <text x="165" y="310" text-anchor="middle" font-family="'Inter', sans-serif" font-size="8" fill="#94A3B8">CITRULLINE</text>
+  <line x1="200" y1="284" x2="200" y2="314" stroke="rgba(255,255,255,0.15)"/>
+  <text x="235" y="296" text-anchor="middle" font-family="'Outfit', sans-serif" font-weight="700" font-size="14" fill="#FFFFFF">350mg</text>
+  <text x="235" y="310" text-anchor="middle" font-family="'Inter', sans-serif" font-size="8" fill="#94A3B8">CAFFEINE</text>
+
+  <text x="200" y="344" text-anchor="middle" font-family="'Inter', sans-serif" font-weight="600" font-size="10" fill="url(#metalSilver3)" letter-spacing="1.5">420G / 30 HARDCORE DOSES</text>
+
+  <!-- Highlight -->
+  <line x1="112" y1="145" x2="112" y2="380" stroke="rgba(255,255,255,0.2)" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
